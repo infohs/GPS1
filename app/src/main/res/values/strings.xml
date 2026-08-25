@@ -1,0 +1,12 @@
+<resources>
+    <string name="app_name">GpsLogger</string>
+    <string name="title_agent_id">کد بازاریاب (AgentId)</string>
+    <string name="btn_save_agent">ذخیره کد بازاریاب</string>
+    <string name="btn_start">شروع ارسال موقعیت</string>
+    <string name="btn_stop">توقف ارسال</string>
+    <string name="status_ready">آماده</string>
+    <string name="status_sending">در حال ارسال موقعیت...</string>
+    <string name="status_success">ارسال موفق</string>
+    <string name="status_error">خطا در ارسال</string>
+    <string name="last_send_time">آخرین زمان ارسال موفق</string>
+</resources>
